@@ -1,0 +1,22 @@
+meta {
+  name: get score with strike
+  type: http
+  seq: 1
+}
+
+post {
+  url: http://127.0.0.1:8000/score
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "user_id": "alice",
+    "rolls": [4, 5, "X", 8, 1]
+  }
+}
+
+settings {
+  encodeUrl: true
+}

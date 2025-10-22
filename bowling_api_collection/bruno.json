@@ -1,0 +1,9 @@
+{
+  "version": "1",
+  "name": "bowling_api_collection",
+  "type": "collection",
+  "ignore": [
+    "node_modules",
+    ".git"
+  ]
+}

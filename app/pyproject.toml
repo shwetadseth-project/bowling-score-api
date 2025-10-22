@@ -1,0 +1,33 @@
+[tool.poetry]
+name = "bowling-score-api"
+version = "1.0.0"
+description = "A FastAPI-based multi-user bowling score calculator."
+authors = ["Shweta Seth <shwetadseth@gmail.com>"]
+readme = "README.md"
+license = "MIT"
+package-mode = false
+
+[tool.poetry.dependencies]
+python = ">=3.11"
+fastapi = "^0.115.0"
+uvicorn = "^0.30.0"
+pydantic = "^2.8.0"
+typing-extensions = "^4.9.0"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^8.0.0"
+httpx = "^0.27.0"
+black = "^24.3.0"
+isort = "^5.13.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.pytest.ini_options]
+addopts = "-v"
+testpaths = ["app/tests"]
+markers = [
+    "asyncio: mark test as async to run with pytest-asyncio"
+]
+asyncio_mode = "auto"
